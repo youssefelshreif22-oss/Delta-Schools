@@ -1,0 +1,390 @@
+
+/* ===== General Settings ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0188ff;
+    color: #263449;
+    line-height: 1.8;
+}
+
+/* ===== Main Container ===== */
+#The-School {
+    width: min(1150px, 92%);
+    margin: 40px auto;
+}
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(135deg, #09b4da, #1215ad);
+    color: rgb(231, 173, 15);
+    padding: 55px 25px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    letter-spacing: 1px;
+}
+
+/* ===== Sections ===== */
+section {
+    background: rgb(231, 188, 48);
+    margin: 25px 0;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(20,50,90,0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(20,50,90,0.12);
+}
+
+section h2 {
+    color: #1766a6;
+    font-size: 25px;
+    margin-bottom: 18px;
+    border-bottom: 3px solid #d79e17;
+    padding-bottom: 10px;
+}
+
+/* ===== Images ===== */
+section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* ===== Paragraphs ===== */
+p {
+    font-size: 16px;
+    margin: 12px 0;
+}
+
+/* ===== Lists ===== */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #102b50;
+    color: rgb(195, 150, 27);
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 15px;
+}
+
+footer h2 {
+    color: #c89e36;
+    margin-bottom: 12px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    #The-School {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    header {
+        padding: 35px 15px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+}
+
+.statistics {
+    text-align: center;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #178ba5, #202a83);
+    color: rgb(196, 139, 46);
+    padding: 25px 15px;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: scale(1.04);
+}
+
+.stat-card h3 {
+    font-size: 35px;
+    color: #f5c75e;
+}
+
+.stat-card p {
+    font-weight: 600;
+}
+
+/* ===== PREMIUM WEBSITE ENHANCEMENTS ===== */
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better Selection */
+::selection {
+    background: #d9ad55;
+    color: #101f3d;
+}
+
+/* Modern Hover Effects */
+button,
+a,
+.card,
+[class*="card"] {
+    transition: all 0.3s ease;
+}
+
+/* Image Hover Animation */
+img {
+    transition: transform 0.6s ease;
+}
+
+img:hover {
+    transform: scale(1.025);
+}
+
+/* Modern Card Effects */
+.card,
+[class*="card"] {
+    border-radius: 14px;
+}
+
+.card:hover,
+[class*="card"]:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(16, 31, 61, 0.15);
+}
+
+/* Scroll Progress */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        #d9ad55,
+        #f5d995
+    );
+    z-index: 9999;
+}
+
+/* Back To Top */
+.back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #101f3d;
+    color: white;
+    border: 1px solid #d9ad55;
+    border-radius: 50%;
+    font-size: 24px;
+    text-decoration: none;
+    z-index: 999;
+    box-shadow: 0 5px 20px rgba(0,0,0,.2);
+}
+
+.back-to-top:hover {
+    background: #d9ad55;
+    color: #101f3d;
+    transform: translateY(-5px);
+}
+
+/* Background Glow */
+.background-effects {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: .12;
+}
+
+.glow-one {
+    background: #d9ad55;
+    top: 10%;
+    left: -100px;
+}
+
+.glow-two {
+    background: #426da8;
+    bottom: 10%;
+    right: -100px;
+}
+
+/* Responsive Improvements */
+@media (max-width: 768px) {
+    .back-to-top {
+        right: 15px;
+        bottom: 15px;
+        width: 42px;
+        height: 42px;
+    }
+
+    img:hover {
+        transform: none;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ===== DIRECTOR - NORMAL PAGE SECTION ===== */
+
+.Director {
+    /* Normal document positioning */
+    position: static !important;
+    display: block;
+    float: none;
+    clear: both;
+
+    /* Size and spacing */
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto 30px;
+    padding: 25px 20px;
+
+    /* Gradient background */
+    background:
+        linear-gradient(
+            135deg,
+            rgb(4, 0, 255),
+            rgba(10, 129, 18, 0.447)
+        ) padding-box,
+        linear-gradient(
+            135deg,
+            cyan,
+            rgb(13, 255, 0)
+        ) border-box;
+
+    /* Border */
+    border: 2px solid transparent;
+    border-radius: 15px;
+
+    /* Text */
+    color: rgb(255, 255, 255);
+    text-align: center;
+
+    /* Shadow */
+    box-shadow:
+        0 8px 25px rgba(255, 213, 0, 0.25);
+
+    /* Prevent movement */
+    transform: none !important;
+    animation: none !important;
+}
+
+/* Director Heading */
+.Director h2 {
+    color: rgb(253, 154, 15);
+    font-size: 26px;
+    margin: 0 0 12px;
+    font-weight: 800;
+}
+
+/* Director Footer */
+.Director footer {
+    color: rgb(200, 140, 56);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .Director {
+        width: 95%;
+        margin: 35px auto 20px;
+        padding: 20px 12px;
+    }
+
+    .Director h2 {
+        font-size: 22px;
+    }
+
+    .Director footer {
+        font-size: 14px;
+    }
+}
+/* ===== DELTA SCHOOL VIDEO ===== */
+
+.school-video {
+    width: 95%;
+    max-width: 1100px;
+    margin: 35px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    background: #10172F;
+}
+
+.school-video video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    object-fit: contain;
+}
